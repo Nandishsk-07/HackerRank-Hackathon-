@@ -1,0 +1,32 @@
+# Secrets & environment variables
+.env
+*.env
+.env.*
+!.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime caches, checkpoints, traces, and backups
+code/.cache/
+code/traces/
+backup_v1/
+submission-stage/
+
+# Generated outputs, logs, and submission archives (kept out of version control)
+log.txt
+output.csv
+sample_generated.csv
+*.zip
+agent-trace/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.kilo/
+.kilocode/
